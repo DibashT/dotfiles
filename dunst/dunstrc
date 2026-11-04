@@ -1,7 +1,7 @@
-# Tokyo Night theme for dunst.
+# Kanagawa theme for dunst.
 # Theme ONLY: colors + font. Everything else (geometry, timeouts,
 # behavior) intentionally left at dunst defaults.
-# Palette matches sway/config.d/colors.
+# Palette follows Kanagawa Wave (sumiInk / crystalBlue / samuraiRed).
 
 [global]
     font = JetBrainsMono Nerd Font 9
@@ -30,21 +30,21 @@
     # progress_bar_corner_radius = 3
 
 [urgency_low]
-    background = "#1e2030"
-    foreground = "#b8c0e0"
-    frame_color = "#494d64"
-    highlight = "#8aadf4"
+    background = "#16161D"
+    foreground = "#C8C093"
+    frame_color = "#54546D"
+    highlight = "#7E9CD8"
     timeout = 5
 
 [urgency_normal]
-    background = "#24273a"
-    foreground = "#cad3f5"
-    frame_color = "#8aadf4"
-    highlight = "#8aadf4"
+    background = "#1F1F28"
+    foreground = "#DCD7BA"
+    frame_color = "#7E9CD8"
+    highlight = "#7E9CD8"
     timeout = 5
 
 [urgency_critical]
-    background = "#24273a"
-    foreground = "#ed8796"
-    frame_color = "#ed8796"
-    highlight = "#ed8796"
+    background = "#1F1F28"
+    foreground = "#E82424"
+    frame_color = "#E82424"
+    highlight = "#E82424"

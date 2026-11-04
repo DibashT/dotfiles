@@ -17,3 +17,9 @@
 
 // @import "~/.config/rofi/colors/tokyonight.rasi"
 @import "~/.config/rofi/colors/dracula.rasi"
+
+/* Background-only Kanagawa override (accent colors stay Dracula) */
+* {
+  background: #1F1F28;
+  background-alt: #2A2A37;
+}

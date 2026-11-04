@@ -18,16 +18,6 @@ mv "${style_file}.temp" "${style_background_file}"
 
 echo "File names swapped successfully!"
 
-# reload sway
-# swaymsg reload
-
-# pkill waybar && waybar &
-
-# Ensure only one Waybar instance runs
-pkill -x waybar && swaymsg reload
-
-# reload sway
-# swaymsg reload
-
-# Ensure only one Waybar instance runs
-# pkill -x waybar && sleep 0.1 && waybar &
+# Ask the running Waybar to reload its config and CSS in place.
+# This avoids a full Sway reload and the bar restart/flicker that comes with it.
+pkill -USR2 -x waybar || true

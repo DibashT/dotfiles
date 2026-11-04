@@ -361,8 +361,8 @@
         "input_mode": Pane(Property(
             content: [
                 (kind: Transform(Replace(content: (kind: Property(Status(InputMode()))), replacements: [
-                (match: "Normal", replace: (kind: Text(" NORMAL "), style: (fg: "#191724", bg: "#7e9cd8", modifiers: "Bold"))),
-                (match: "Insert", replace: (kind: Text(" INSERT "), style: (fg: "#191724", bg: "#98bb6c", modifiers: "Bold"))),
+                (match: "Normal", replace: (kind: Text(" NORMAL "), style: (fg: "#16161D", bg: "#7E9CD8", modifiers: "Bold"))),
+                (match: "Insert", replace: (kind: Text(" INSERT "), style: (fg: "#16161D", bg: "#98BB6C", modifiers: "Bold"))),
                 ])))
             ], align: Center
         )),

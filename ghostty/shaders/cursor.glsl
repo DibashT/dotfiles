@@ -70,7 +70,6 @@ float determineStartVertexFactor(vec2 a, vec2 b) {
 vec2 getRectangleCenter(vec4 rectangle) {
     return vec2(rectangle.x + (rectangle.z / 2.), rectangle.y - (rectangle.w / 2.));
 }
-
 const vec4 TRAIL_COLOR = vec4(0.902, 0.765, 0.518, 0.7);        // #E6C384 carpYellow
 const vec4 TRAIL_COLOR_ACCENT = vec4(1.0, 0.627, 0.4, 0.6);      // #FFA066 surimiOrange
 const vec4 CURRENT_CURSOR_COLOR = TRAIL_COLOR;

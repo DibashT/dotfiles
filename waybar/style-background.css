@@ -15,7 +15,7 @@
 /* Solid bar with a soft bottom edge instead of a transparent one */
 window#waybar {
     border-bottom: 4px solid shade(@base, 1.1);
-    background-color: shade(@mantle, 0.95);
+    background-color: #1F1F28;
 }
 
 /* Module pills slightly lighter than the bar background.
@@ -36,5 +36,5 @@ window#waybar {
 #mode,
 #tray,
 #custom-system {
-    background-color: shade(@base, 1.1);
+    background-color: #2A2A37;
 }

@@ -1,23 +1,23 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
-        "source": "/home/dibash/.config/fastfetch/pic/blur_girl.jpeg",
+        "source": "/home/dibash/.config/fastfetch/pic/girl.jpg",
         // "type": "chafa",
         "type": "kitty",
-        // "width": 38,
-        "width": 42,
-        "height": 19,
+        "width": 36,
+        "height": 16,
         "padding": {
             "top": 2,
             "left": 3
         },
-        "chafa": {
-            "symbols": "block+border+space",
-            "canvasMode": "TRUECOLOR"
-        }
+        // "chafa": {
+        //     // "symbols": "block+border+space",
+        //     "symbols": "block",
+        //     "canvasMode": "TRUECOLOR"
+        // }
     },
     "modules": [
-        "break",
+        // "break",
         {
             "type": "custom",
             "format": "┌────────────────────── Hardware ──────────────────────┐",
@@ -30,14 +30,14 @@
         },
         {
             "type": "cpu",
-            "key": "│ ├󰍛CPU",
+            "key": "│ ├󰻠 CPU",
             "showPeCoreCount": true,
             "format": "{1}",
             "keyColor": "green"
         },
         {
             "type": "gpu",
-            "key": "│ ├󰍛 GPU",
+            "key": "│ ├󰢮 GPU",
             "keyColor": "green"
         },
         {
@@ -50,7 +50,7 @@
             "format": "└──────────────────────────────────────────────────────┘",
             "outputColor": "red"
         },
-        "break",
+        // "break",
         {
             "type": "custom",
             "format": "┌────────────────────── Software ──────────────────────┐",
@@ -73,7 +73,7 @@
         },
         {
             "type": "command",
-            "key": "│ ├󰏖 Cargo",
+            "key": "│ ├ Cargo",
             "keyColor": "yellow",
             "text": "cargo install --list | grep -c '^[a-z]'"
         },
@@ -84,13 +84,13 @@
         },
         {
             "type": "command",
-            "key": "│ ├ OS Age",
+            "key": "│ ├󰃰 OS Age",
             "keyColor": "yellow",
             "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days"
         },
         {
             "type": "uptime",
-            "key": "└ └ Uptime",
+            "key": "└ └󰅐 Uptime",
             "keyColor": "yellow"
         },
         "break",
@@ -101,17 +101,17 @@
         },
         {
             "type": "lm",
-            "key": "│ ├ LM",
+            "key": "│ ├󰍂 LM",
             "keyColor": "blue"
         },
         {
             "type": "wm",
-            "key": "│ ├ WM",
+            "key": "│ ├󰖯 WM",
             "keyColor": "blue"
         },
         {
             "type": "gpu",
-            "key": "│ ├󰍛 GPU Driver",
+            "key": "│ ├󰖷 GPU Driver",
             "format": "{3}",
             "keyColor": "blue"
         },
@@ -122,13 +122,13 @@
         },
         {
             "type": "custom",
-            "format": "└────────────────────────────────────────────────────┘",
+            "format": "└──────────────────────────────────────────────────────┘",
             "outputColor": "magenta"
         },
         {
             "type": "custom",
-            "format": "               \u001b[90m  \u001b[31m  \u001b[32m  \u001b[33m  \u001b[34m  \u001b[35m  \u001b[36m  \u001b[37m "
+            "format": "                \u001b[90m  \u001b[31m  \u001b[32m  \u001b[33m  \u001b[34m  \u001b[35m  \u001b[36m  \u001b[37m "
         },
-        "break"
+        // "break"
     ]
 }

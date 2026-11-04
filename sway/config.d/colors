@@ -1,11 +1,12 @@
-# sway/config.d/colors — Catppuccin Macchiato palette variables
+# sway/config.d/colors — window decoration palette
+# Border colors are Kanagawa; muted/urgent accents remain Catppuccin for now.
 #################################################
 #                Colors                         #
 #################################################
 
 # Backgrounds
-set $base      "#24273a"
-set $mantle    "#1e2030"
+set $base      "#1F1F28"
+set $mantle    "#16161D"
 set $crust     "#181926"
 
 # Surface panels
@@ -30,5 +31,5 @@ set $green     "#a6da95"
 set $teal      "#8bd5ca"
 set $sky       "#91d7e3"
 set $sapphire  "#7dc4e4"
-set $blue      "#8aadf4"
+set $blue      "#7E9CD8"
 set $mauve     "#c6a0f6"

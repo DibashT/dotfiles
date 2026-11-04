@@ -94,7 +94,7 @@ window#waybar {
 
 #workspaces {
     border-style: solid;
-    background-color: @base;
+    background-color: #2A2A37;
     opacity: 1;
     border-radius: 10px;
     margin: 2px 0px 2px 4px;
@@ -123,7 +123,7 @@ window#waybar {
 #mpd {
     padding: 2px 6px;
     border-style: solid;
-    background-color: shade(@base, 1);
+    background-color: #2A2A37;
     opacity: 1;
     margin: 2px 0;
 }
@@ -362,7 +362,7 @@ window#waybar.empty #window {
 /* } */
 
 tooltip {
-    background: @base;
+    background: #1F1F28;
     border: 1px solid @mauve;
     border-radius: 10px;
     padding: 1px 4px;

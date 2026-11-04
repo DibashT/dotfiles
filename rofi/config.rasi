@@ -27,7 +27,7 @@ configuration {
     background-alt:              #2A2A37; /* sumiInk3 (Search bar & buttons) */
     foreground:                  #DCD7BA; /* fujiWhite (Text) */
     selected:                    #2D4F67; /* waveBlue2 (Selected items) */
-    active:                      #8aadf4; /* sway focused blue (matched) */
+    active:                      #7E9CD8; /* sway focused blue (matched) */
     urgent:                      #E82424; /* samuraiRed (Urgent states) */
 }
 
@@ -38,7 +38,7 @@ window {
     location:                    center;
     anchor:                      center;
     fullscreen:                  false;
-    width:                       560px;
+    width:                       520px;
     // height:                      400px;
     x-offset:                    0px;
     y-offset:                    0px;

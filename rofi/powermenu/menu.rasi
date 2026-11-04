@@ -57,7 +57,7 @@ window {
     location:                    center;
     anchor:                      center;
     fullscreen:                  false;
-    width:                       1100px;
+    width:                       1060px;
     x-offset:                    0px;
     y-offset:                    0px;
 
