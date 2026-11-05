@@ -1,0 +1,12 @@
+/**
+ * Kanagawa Wave palette
+ **/
+
+* {
+    background:     #1F1F28;
+    background-alt: #2A2A37;
+    foreground:     #DCD7BA;
+    selected:       #2D4F67;
+    active:         #7E9CD8;
+    urgent:         #E82424;
+}

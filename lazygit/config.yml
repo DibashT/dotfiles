@@ -6,7 +6,7 @@ gui:
   showCommandLog: false
   theme:
     activeBorderColor:
-      - '#957FB8'
+      - '#A78FC7'
       - bold
     inactiveBorderColor:
       - '#54546D'

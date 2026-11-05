@@ -30,7 +30,11 @@ plugins=(
   zsh-syntax-highlighting
 )
 
-source $ZSH/oh-my-zsh.sh
+if [[ -f $ZSH/oh-my-zsh.sh ]]; then
+  source $ZSH/oh-my-zsh.sh
+else
+  print -u2 "oh-my-zsh not found at $ZSH/oh-my-zsh.sh — skipping"
+fi
 
  # --- HISTORY SETTINGS ---
 HISTSIZE=100000
@@ -117,7 +121,11 @@ export PYENV_ROOT="$HOME/.pyenv"
 
 [[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
 
-eval "$(pyenv init -)"
+if command -v pyenv >/dev/null; then
+  eval "$(pyenv init -)"
+else
+  print -u2 "pyenv not found — skipping pyenv init"
+fi
 
 # --- CURSOR ---
 # Steady block, restored on every prompt (survives nvim/fzf/exit + Ghostty integration)

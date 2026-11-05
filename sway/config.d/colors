@@ -1,5 +1,4 @@
-# sway/config.d/colors — window decoration palette
-# Border colors are Kanagawa; muted/urgent accents remain Catppuccin for now.
+# sway/config.d/colors — Kanagawa Wave window decoration palette
 #################################################
 #                Colors                         #
 #################################################
@@ -7,29 +6,29 @@
 # Backgrounds
 set $base      "#1F1F28"
 set $mantle    "#16161D"
-set $crust     "#181926"
+set $crust     "#090618"
 
 # Surface panels
-set $surface2  "#5b6078"
-set $surface1  "#494d64"
-set $surface0  "#363a4f"
+set $surface2  "#54546D"
+set $surface1  "#363646"
+set $surface0  "#2A2A37"
 
 # Overlays
-set $overlay2  "#939ab7"
-set $overlay1  "#8087a2"
-set $overlay0  "#6e738d"
+set $overlay2  "#9CABCA"
+set $overlay1  "#938AA9"
+set $overlay0  "#727169"
 
 # Text
-set $text      "#cad3f5"
-set $subtext1  "#b8c0e0"
-set $subtext0  "#a5adcb"
+set $text      "#DCD7BA"
+set $subtext1  "#C8C093"
+set $subtext0  "#A6A69C"
 
 # Accents
-set $red       "#ed8796"
-set $peach     "#f5a97f"
-set $green     "#a6da95"
-set $teal      "#8bd5ca"
-set $sky       "#91d7e3"
-set $sapphire  "#7dc4e4"
+set $red       "#E46876"
+set $peach     "#FFA066"
+set $green     "#98BB6C"
+set $teal      "#7AA89F"
+set $sky       "#7FB4CA"
+set $sapphire  "#7FB4CA"
 set $blue      "#7E9CD8"
-set $mauve     "#c6a0f6"
+set $mauve     "#A78FC7"

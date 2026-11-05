@@ -77,11 +77,6 @@
 //     "tooltip": true,
 //     "tooltip-format": "Swap between waybar Themes"
 //   },
-  "custom/mpd": {
-    "format": " {title} - {artist}",
-    "interval": 5,
-    "exec": "mpc current --format='\"title\":\"%title%\",\"artist\":\"%artist%\"'"
-  },
   // "custom/cava-internal": {
   //   "exec": "sh ~/.config/waybar/scripts/Cava.sh",
   //   "format": "{}",
@@ -103,7 +98,7 @@
         },
         "separate-outputs": true,
       "max-length": 50,
-      "format": "<span color=\"#24273a\" size=\"small\">{}</span>"
+      "format": "<span color=\"#1F1F28\" size=\"small\">{}</span>"
       // or size=\"larger\", size=\"x-large\", etc.
   },
   "idle_inhibitor": {
@@ -127,11 +122,11 @@
       "on-scroll": 1,
       "on-click-right": "mode",
       "format": {
-	"months": "<span color='#c6a0f6'><b>{}</b></span>",  // Purple
+	"months": "<span color='#A78FC7'><b>{}</b></span>",  // Mauve
 	"days": "<span color='#7E9CD8'><b>{}</b></span>",    // Blue
-	"weeks": "<span color='#a6da95'><b>W{}</b></span>",  // Green
-	"weekdays": "<span color='#eed49f'><b>{}</b></span>",// Yellow
-	"today": "<span background='#91d7e3' color='#181926'><b><u>{}</u></b></span>" // Cyan background with dark text
+	"weeks": "<span color='#98BB6C'><b>W{}</b></span>",  // Green
+	"weekdays": "<span color='#E6C384'><b>{}</b></span>",// Yellow
+	"today": "<span background='#7FB4CA' color='#1F1F28'><b><u>{}</u></b></span>" // Cyan background with dark text
       }
     },
     "actions": {
@@ -164,10 +159,10 @@
     // CPU package via stable device path (no hwmon/thermal-zone index).
     // hwmon-path-abs omits the hwmon/hwmon# subdir, so it survives
     // renumbering across boots/kernels. temp1_input = Package id 0.
+    // Intel coretemp path; change to k10temp/zenpower on AMD.
     "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",
     "input-filename": "temp1_input",
     "critical-threshold": 90,
-    // "format-critical": "{temperatureC}°C  ",
     "format": " {temperatureC:>3}°C "
   },
   // SSD (Root partition)
@@ -182,7 +177,8 @@
      "interval": 30,
      "format": "󰋊 {percentage_used}% ",
      "path": "/mnt/storage",
-     "tooltip-format": "HDD: {used} / {total} used"
+     "tooltip-format": "HDD: {used} / {total} used",
+     "on-click": "thunar /mnt/storage"
    },
     // Group Hardware
      "group/hardware": {
@@ -242,7 +238,7 @@
     // "format-ethernet": " {ifname}: {ipaddr}/{cidr}",
     "format-ethernet": "",
     "format-disconnected": "⚠ Disconnected",
-    "tooltip-format": " {ifname} via {gwaddri}",
+    "tooltip-format": " {ifname} via {gwaddr}",
     "tooltip-format-wifi": " {essid} ({signalStrength}%)",
     "tooltip-format-ethernet": " {ifname} ({ipaddr}/{cidr})",
     "tooltip-format-disconnected": "⚠ Disconnected",
@@ -281,8 +277,6 @@
   },
   "custom/launcher": {
     "format": ""  ,
-    // "format": "󰣇"  ,
-    // "format": "󰠦"  ,
     // "on-click": "rofi -show drun -replace",
     "on-click": "rofi -show drun -theme ~/.config/rofi/launchers/launcher-1.rasi -replace",
     "tooltip": false

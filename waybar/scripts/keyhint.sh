@@ -50,5 +50,5 @@ grep -h '^[[:space:]]*bindsym' "$CONFIG_DIR"/*.conf 2>/dev/null \
       }' \
   | LC_ALL=C sort -t "$(printf '\t')" -k1,1n -k2,2n -k3,3 \
   | cut -f4- \
-  | awk '{ key=$1; $1=""; sub(/^ /, ""); pad = 18 - length(key); if (pad < 0) pad = 0; printf "<b>%s</b>%*s <span color=\"#F6C177\">:</span> %.80s\n", key, pad, "", $0 }' \
+  | awk '{ key=$1; $1=""; sub(/^ /, ""); pad = 18 - length(key); if (pad < 0) pad = 0; printf "<b>%s</b>%*s <span color=\"#E6C384\">:</span> %.80s\n", key, pad, "", $0 }' \
   | rofi -dmenu -i -markup-rows -p 'Sway keys (type to filter)' -l 7 -theme ~/.config/rofi/keyhint.rasi

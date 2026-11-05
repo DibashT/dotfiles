@@ -1,30 +1,31 @@
-@define-color base   #24273a;
-@define-color mantle #1e2030;
-@define-color crust  #181926;
+/* Kanagawa Wave palette for Waybar */
+@define-color base   #1F1F28;
+@define-color mantle #16161D;
+@define-color crust  #090618;
 
-@define-color text     #cad3f5;
-@define-color subtext0 #a5adcb;
-@define-color subtext1 #b8c0e0;
+@define-color text     #DCD7BA;
+@define-color subtext0 #A6A69C;
+@define-color subtext1 #C8C093;
 
-@define-color surface0 #363a4f;
-@define-color surface1 #494d64;
-@define-color surface2 #5b6078;
+@define-color surface0 #2A2A37;
+@define-color surface1 #363646;
+@define-color surface2 #54546D;
 
-@define-color overlay0 #6e738d;
-@define-color overlay1 #8087a2;
-@define-color overlay2 #939ab7;
+@define-color overlay0 #727169;
+@define-color overlay1 #938AA9;
+@define-color overlay2 #9CABCA;
 
 @define-color blue      #7E9CD8;
-@define-color lavender  #b7bdf8;
-@define-color sapphire  #7dc4e4;
-@define-color sky       #91d7e3;
-@define-color teal      #8bd5ca;
-@define-color green     #a6da95;
-@define-color yellow    #eed49f;
-@define-color peach     #f5a97f;
-@define-color maroon    #ee99a0;
-@define-color red       #ed8796;
-@define-color mauve     #c6a0f6;
-@define-color pink      #f5bde6;
-@define-color flamingo  #f0c6c6;
-@define-color rosewater #f4dbd6;
+@define-color lavender  #B8B4D0;
+@define-color sapphire  #7FB4CA;
+@define-color sky       #7FB4CA;
+@define-color teal      #7AA89F;
+@define-color green     #98BB6C;
+@define-color yellow    #E6C384;
+@define-color peach     #FFA066;
+@define-color maroon    #E46876;
+@define-color red       #E46876;
+@define-color mauve     #A78FC7;
+@define-color pink      #D27E99;
+@define-color flamingo  #D27E99;
+@define-color rosewater #DCD7BA;

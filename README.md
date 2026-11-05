@@ -36,6 +36,44 @@ This repo contains the configs I use for my daily desktop setup:
 └── .zshrc        # Zsh configuration
 ```
 
+## Packages
+
+Core (Fedora):
+
+```bash
+sudo dnf install -y sway waybar rofi ghostty wlogout swaylock swayidle swaynag wl-clipboard cliphist grimshot wlsunset dbus-x11
+```
+
+CLI tools (`~/.zshrc` + Neovim depend on these):
+
+```bash
+sudo dnf install -y zsh tmux nvim git curl jq ripgrep fzf fd-find bat yt-dlp lazygit fastfetch mpd rmpc mpv cava
+```
+
+Shell / Python / LSP extras:
+
+```bash
+# oh-my-zsh
+git clone https://github.com/ohmyzsh/ohmyzsh ~/.oh-my-zsh
+git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+git clone https://github.com/zsh-users/zsh-syntax-highlighting ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+
+# pyenv (or your preferred version manager)
+curl https://pyenv.run | bash
+
+# LSP servers (dep-free, via uv — install uv first: curl -LsSf https://astral.sh/uv/install.sh | sh)
+uv tool install ty@latest
+uv tool install ruff@latest
+# lua-language-server: dnf or brew; ts_ls is bundled with nvim-lspconfig
+```
+
+Optional but referenced by your configs:
+
+- Wallpaper: `~/.config/backgrounds/wallhaven-5gwvz5.jpg` (not in repo)
+- bat theme: `~/.config/bat/themes/KanagawaMocha.tmTheme` + `bat cache --build`
+- Wiki notes: `~/git/wiki/*.md` + `index.md`
+- Fonts: `JetBrainsMono Nerd Font Mono` (required by `ghostty/config.ghostty`)
+
 ## Setup
 
 Clone the repository:
@@ -46,7 +84,13 @@ git clone https://github.com/DibashT/dotfiles.git ~/dotfiles
 
 I use symlinks so changes made in the repository are immediately used by the applications.
 
-Example:
+Run the installer (backs up existing configs, prints a warning if required binaries are missing):
+
+```bash
+cd ~/dotfiles && ./install.sh
+```
+
+Manual alternative (back up any existing configuration first):
 
 ```bash
 ln -s ~/dotfiles/nvim ~/.config/nvim
@@ -57,8 +101,6 @@ ln -s ~/dotfiles/waybar ~/.config/waybar
 ln -s ~/dotfiles/rofi ~/.config/rofi
 ln -s ~/dotfiles/.zshrc ~/.zshrc
 ```
-
-Back up any existing configuration before creating the links.
 
 ## Neovim
 

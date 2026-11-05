@@ -1,14 +1,11 @@
 /* Copyright (C) 2020-2023 Aditya Shakya <adi1090x@gmail.com> */
 
-/* Colors */
+/* Colors — Kanagawa Wave */
 
+/* Import color-scheme from `colors` directory */
+@import "~/.config/rofi/colors/kanagawa.rasi"
+
+/* Extra token not in kanagawa.rasi */
 * {
-  background:    #1a1b26;
-  background-alt: #16161e;
-  //border:        #89ddff;
-  border:        #bb9af7;
-  foreground:    #c0caf5;
-  selected:      #bb9af7;
-  active:        #bb9af7;
-  urgent:        #f7768e;
+  border: #7E9CD8;
 }

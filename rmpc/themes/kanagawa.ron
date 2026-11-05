@@ -99,7 +99,7 @@ level_styles: (
     ),
 
     trace: (
-        fg: "#957FB8",
+        fg: "#A78FC7",
         bg: "#16161D"
     ),
 ),

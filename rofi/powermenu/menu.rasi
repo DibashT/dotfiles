@@ -47,7 +47,7 @@ configuration {
 
     general-radius: 40px;
 
-    element-font: "feather 28";
+    element-font: "Font Awesome 6 Free Solid 28";
 }
 
 /*****----- Main Window -----*****/
