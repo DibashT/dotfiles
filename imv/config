@@ -1,0 +1,24 @@
+# imv configuration
+# Loaded from ~/.config/imv/config (symlinked to dotfiles/imv/config).
+
+[options]
+suppress_default_binds = false
+overlay = true
+overlay_font = Monospace:14
+background = checks
+
+[binds]
+# Vim-like image navigation
+h = prev
+l = next
+
+# Trash the current image and advance to the next one.
+# `prev; next` forces imv's direction forward so `close` picks the next
+# image even if you were browsing backwards with h.
+<Shift+D> = exec gio trash "$imv_current_file"; prev; next; close
+
+# Copy the current image path to the clipboard
+y = exec wl-copy "$imv_current_file"
+
+# Open the current image in Neovim inside Ghostty (disabled)
+# e = exec ghostty -e nvim "$imv_current_file"

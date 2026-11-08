@@ -97,7 +97,7 @@
             "(.*) Microsoft Teams": "$1"
         },
         "separate-outputs": true,
-      "max-length": 50,
+      "max-length": 30,
       "format": "<span color=\"#1F1F28\" size=\"small\">{}</span>"
       // or size=\"larger\", size=\"x-large\", etc.
   },

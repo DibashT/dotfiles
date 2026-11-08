@@ -8,7 +8,7 @@
 ######################################################################
 
 # set background
-output * bg /home/dibash/.config/backgrounds/a_house_with_stairs_leading_to_the_front.png fill
+output * bg /home/dibash/.config/backgrounds/afxbooe7jzph1.png fill
 
 # Define $mod before includes: system fragments (65-mode-passthrough.conf)
 # use it, and with single layered-include they load alphabetically before

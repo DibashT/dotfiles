@@ -47,7 +47,7 @@ sudo dnf install -y sway waybar rofi ghostty wlogout swaylock swayidle swaynag w
 CLI tools (`~/.zshrc` + Neovim depend on these):
 
 ```bash
-sudo dnf install -y zsh tmux nvim git curl jq ripgrep fzf fd-find bat yt-dlp lazygit fastfetch mpd rmpc mpv cava
+sudo dnf install -y zsh tmux nvim git curl jq ripgrep fzf fd-find bat yt-dlp lazygit fastfetch mpd rmpc mpv cava imv
 ```
 
 Shell / Python / LSP extras:

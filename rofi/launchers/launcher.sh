@@ -15,8 +15,15 @@
 
 dir="$HOME/.config/rofi/launchers"
 theme='launcher-1'
+# theme='launcher-plain'
+
+## The plain theme is a combined drun/run list; the sidebar one is drun only
+case "$theme" in
+    launcher-plain*) mode='combi' ;;
+    *)               mode='drun' ;;
+esac
 
 ## Run
 rofi \
-    -show drun \
-    -theme ${dir}/${theme}.rasi
+    -show "${mode}" \
+    -theme "${dir}/${theme}.rasi"

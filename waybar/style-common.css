@@ -31,7 +31,7 @@
     border: 0;
     padding: 0 0;
     font-family: "Fira Sans Semibold", "Font Awesome 7 Free", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
-    font-size: 14px;
+    font-size: 15px;
 }
 
 window#waybar {
@@ -45,7 +45,7 @@ window#waybar {
     border-radius: 9px;
     margin: 0px 0px;
     padding: 2px 2px;
-    font-size: 14px;
+    font-size: 15px;
     opacity: 1;
 }
 
@@ -59,7 +59,7 @@ window#waybar {
     color: @mauve;
     background: none;
     border-radius: 9px;
-    font-size: 14px;
+    font-size: 15px;
     opacity: 1;
 }
 
@@ -198,8 +198,10 @@ window#waybar.empty #window {
     border-radius: 9px;
     margin-right: 4px;
     color: @peach;
-    min-width: 26px;
-    padding: 2px 2px;
+    /* Fixed slot wide enough for the widest icon, so the pill does not
+       resize when the on/off glyph changes. */
+    min-width: 28px;
+    padding: 1px 1px;
 }
 
 #custom-nightlight.off {

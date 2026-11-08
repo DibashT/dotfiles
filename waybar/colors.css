@@ -1,31 +1,34 @@
 /* Kanagawa Wave palette for Waybar */
+/* Foreground/accent colors are ~19% brighter than stock Kanagawa
+ * (two 10% steps toward white).
+ * surface0 matches the Kanagawa main background used by Ghostty/Rofi. */
 @define-color base   #1F1F28;
 @define-color mantle #16161D;
 @define-color crust  #090618;
 
-@define-color text     #DCD7BA;
-@define-color subtext0 #A6A69C;
-@define-color subtext1 #C8C093;
+@define-color text     #E3DFC7;
+@define-color subtext0 #B7B7AF;
+@define-color subtext1 #D3CCA8;
 
-@define-color surface0 #2A2A37;
+@define-color surface0 #1F1F28;
 @define-color surface1 #363646;
 @define-color surface2 #54546D;
 
-@define-color overlay0 #727169;
-@define-color overlay1 #938AA9;
-@define-color overlay2 #9CABCA;
+@define-color overlay0 #8D8C86;
+@define-color overlay1 #A8A0BA;
+@define-color overlay2 #AFBBD4;
 
-@define-color blue      #7E9CD8;
-@define-color lavender  #B8B4D0;
-@define-color sapphire  #7FB4CA;
-@define-color sky       #7FB4CA;
-@define-color teal      #7AA89F;
-@define-color green     #98BB6C;
-@define-color yellow    #E6C384;
-@define-color peach     #FFA066;
-@define-color maroon    #E46876;
-@define-color red       #E46876;
-@define-color mauve     #A78FC7;
-@define-color pink      #D27E99;
-@define-color flamingo  #D27E99;
-@define-color rosewater #DCD7BA;
+@define-color blue      #97AFE0;
+@define-color lavender  #C5C3D9;
+@define-color sapphire  #98C3D4;
+@define-color sky       #98C3D4;
+@define-color teal      #93B9B2;
+@define-color green     #ABC888;
+@define-color yellow    #EACE9B;
+@define-color peach     #FFB283;
+@define-color maroon    #E98590;
+@define-color red       #E98590;
+@define-color mauve     #B8A4D2;
+@define-color pink      #DA97AC;
+@define-color flamingo  #DA97AC;
+@define-color rosewater #E3DFC7;

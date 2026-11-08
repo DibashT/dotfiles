@@ -1,0 +1,195 @@
+/**
+ * Plain launcher — stock rofi layout with Kanagawa Wave colors.
+ * Active when launcher.sh sets theme='launcher-plain'.
+ * Shows a combined drun/run list.
+ */
+
+@import "../colors/kanagawa.rasi"
+
+configuration {
+    modes:              "combi";
+    combi-modes:        "drun,run";
+    show-icons:         false;
+    display-drun:       "drun";
+    display-run:        "run";
+    display-window:     "window";
+    drun-display-format: "{name} <span weight='light' size='small'><i>({generic})</i></span>";
+    window-format:      "{c} · {t}";
+}
+
+/*****----- Global -----*****/
+* {
+    font:               "JetBrains Mono Nerd Font 12";
+    background-color:   transparent;
+    border-color:       @active;
+    separatorcolor:     @active;
+    spacing:            2;
+}
+
+/*****----- Main Window -----*****/
+window {
+    enabled:            true;
+    transparency:       "real";
+    location:           center;
+    anchor:             center;
+    fullscreen:         false;
+    width:              480px;
+    x-offset:           0px;
+    y-offset:           0px;
+    padding:            0px;
+    cursor:             "default";
+    background-color:   @background;
+    border-radius:      0px;
+    border:             2px;
+    border-color:       @active;
+}
+
+/*****----- Main Box -----*****/
+mainbox {
+    enabled:            true;
+    spacing:            0px;
+    padding:            0px;
+    background-color:   transparent;
+    children:           [ "inputbar", "message", "listview" ];
+}
+
+/*****----- Inputbar -----*****/
+inputbar {
+    enabled:            true;
+    padding:            8px 8px;
+    spacing:            0px;
+    background-color:   @background-alt;
+    text-color:         @foreground;
+    children:           [ "textbox-prompt-colon", "entry" ];
+}
+
+textbox-prompt-colon {
+    enabled:            true;
+    expand:             false;
+    margin:             0px 0.3em 0px 0px;
+    str:                ":";
+    text-color:         inherit;
+}
+
+entry {
+    enabled:            true;
+    spacing:            0px;
+    background-color:   transparent;
+    text-color:         @foreground;
+    cursor:             text;
+    placeholder:        "";
+    placeholder-color:  @foreground;
+}
+
+/*****----- Message -----*****/
+message {
+    enabled:            true;
+    padding:            1px;
+    margin:             0px;
+    border:             2px dash 0px 0px;
+    border-color:       @separatorcolor;
+    background-color:   transparent;
+    text-color:         @foreground;
+}
+
+textbox {
+    padding:            0px;
+    background-color:   transparent;
+    text-color:         @foreground;
+    vertical-align:     0.5;
+    horizontal-align:   0.0;
+}
+
+error-message {
+    padding:            1px;
+    background-color:   transparent;
+    text-color:         @urgent;
+}
+
+/*****----- Listview -----*****/
+listview {
+    enabled:            true;
+    columns:            1;
+    lines:              15;
+    cycle:              true;
+    dynamic:            true;
+    scrollbar:          false;
+    layout:             vertical;
+    reverse:            false;
+    fixed-height:       0;
+    fixed-columns:      false;
+
+    padding:            2px 0px 0px;
+    spacing:            2px;
+    border:             2px dash 0px 0px;
+    border-color:       @separatorcolor;
+    background-color:   transparent;
+    text-color:         @foreground;
+    cursor:             "default";
+}
+
+/*****----- Elements -----*****/
+element {
+    enabled:            true;
+    padding:            6px 8px;
+    spacing:            5px;
+    border:             0px;
+    border-radius:      0px;
+    background-color:   transparent;
+    text-color:         @foreground;
+    cursor:             pointer;
+}
+
+element normal.normal {
+    background-color:   @background;
+    text-color:         @foreground;
+}
+
+element normal.urgent {
+    background-color:   @background;
+    text-color:         @urgent;
+}
+
+element normal.active {
+    background-color:   @background;
+    text-color:         @active;
+}
+
+element selected.normal {
+    background-color:   @selected;
+    text-color:         @foreground;
+}
+
+element selected.urgent {
+    background-color:   @urgent;
+    text-color:         @background;
+}
+
+element selected.active {
+    background-color:   @active;
+    text-color:         @background;
+}
+
+element alternate.normal {
+    background-color:   transparent;
+    text-color:         @foreground;
+}
+
+element alternate.urgent {
+    background-color:   transparent;
+    text-color:         @urgent;
+}
+
+element alternate.active {
+    background-color:   transparent;
+    text-color:         @active;
+}
+
+element-text {
+    background-color:   transparent;
+    text-color:         inherit;
+    cursor:             inherit;
+    highlight:          inherit;
+    vertical-align:     0.5;
+    horizontal-align:   0.0;
+}
