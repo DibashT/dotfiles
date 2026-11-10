@@ -42,7 +42,7 @@ window#waybar {
 
 #workspaces button {
     color: @text;
-    border-radius: 9px;
+    border-radius: 0;
     margin: 0px 0px;
     padding: 2px 2px;
     font-size: 15px;
@@ -58,7 +58,7 @@ window#waybar {
 #workspaces button.focused {
     color: @mauve;
     background: none;
-    border-radius: 9px;
+    border-radius: 0;
     font-size: 15px;
     opacity: 1;
 }
@@ -95,8 +95,10 @@ window#waybar {
 #workspaces {
     background-color: @surface0;
     opacity: 1;
-    border-radius: 9px;
-    margin: 2px 0px 2px 4px;
+    border: 2px solid @surface2;
+    border-left-width: 0;
+    border-radius: 0;
+    margin: 0;
     padding: 2px 4px;
 }
 
@@ -123,16 +125,25 @@ window#waybar {
     padding: 2px 6px;
     background-color: @surface0;
     opacity: 1;
-    margin: 2px 0;
+    border: 2px solid @surface2;
+    border-left-width: 0;
+    margin: 0;
+}
+
+/* First pill in each bar section keeps its outer left border. */
+#custom-launcher,
+#clock,
+#custom-nightlight {
+    border-left-width: 2px;
 }
 
 /* -----------------------------------------------------------------------------
   * Module styles
   * -------------------------------------------------------------------------- */
 #mpd {
-    border-radius: 9px;
+    border-radius: 0;
     color: @mauve;
-    margin-left: 4px;
+    margin-left: 0;
     background-color: rgba(0, 0, 0, 0);
 }
 
@@ -164,16 +175,16 @@ window#waybar {
 */
 
 #mode {
-    border-radius: 9px;
+    border-radius: 0;
     color: @mauve;
-    margin-right: 4px;
+    margin-right: 0;
 }
 
 #window {
-    border-radius: 9px;
+    border-radius: 0;
     color: @base;
-    margin-left: 4px;
-    margin-right: 4px;
+    margin-left: 0;
+    margin-right: 0;
     background-color: @blue;
 }
 
@@ -181,7 +192,7 @@ window#waybar.empty #window {
     background-color:transparent;
 }
 #custom-cava-internal {
-    border-radius: 9px;
+    border-radius: 0;
     color: @mauve;
 }
 
@@ -195,8 +206,8 @@ window#waybar.empty #window {
 */
 
 #custom-nightlight {
-    border-radius: 9px;
-    margin-right: 4px;
+    border-radius: 0;
+    margin-right: 0;
     color: @peach;
     /* Fixed slot wide enough for the widest icon, so the pill does not
        resize when the on/off glyph changes. */
@@ -212,22 +223,24 @@ window#waybar.empty #window {
 #clock {
     /* background-color:#a3be8c; */
     color: @sky;
-    border-radius: 9px;
-    margin: 2px 4px;
+    border-radius: 0;
+    margin: 0;
 }
 
 #backlight {
     color: @yellow;
     /* border-bottom: 2px solid @yellow; */
-    border-radius: 9px 0 0 9px;
+    border-radius: 0;
+    /* Grouped with pulseaudio: no divider between them. */
+    border-right-width: 0;
 }
 
 #battery {
     color: @green;
     /* border-bottom: 2px solid @sky; */
     /* border-bottom: 2px solid #d8dee9; */
-    border-radius: 0 9px 9px 0;
-    margin-right: 4px;
+    border-radius: 0;
+    margin-right: 0;
 }
 
 #battery.charging {
@@ -288,8 +301,8 @@ window#waybar.empty #window {
 #network {
     color: @green;
     /* border-bottom: 2px solid @green; */
-    border-radius: 9px;
-    margin-right: 4px;
+    border-radius: 0;
+    margin-right: 0;
 }
 
 #network.disconnected {
@@ -299,22 +312,45 @@ window#waybar.empty #window {
 
 #pulseaudio {
     color: @flamingo;
-    border-radius: 0 9px 9px 0;
-    margin-right: 4px;
+    border-radius: 0;
+    margin-right: 0;
     /* border-bottom: 2px solid @flamingo; */
 }
 
 #pulseaudio.muted {
     color: @overlay0;
-    border-radius: 0 9px 9px 0;
-    margin-right: 4px;
+    border-radius: 0;
+    margin-right: 0;
     /* border-bottom: 2px solid #3b4252; */
 }
 
 #temperature {
     color: @teal;
     /* border-bottom: 2px solid @teal; */
-    border-radius: 9px 0 0 9px;
+    border-radius: 0;
+    /* Grouped with the hardware drawer and battery: no divider after it. */
+    border-right-width: 0;
+}
+
+/* Hardware group: temperature + drawer share one outer pill.
+   The battery stays outside the group as its own pill.
+   The drawer's own modules stay transparent so the group reads as one box. */
+#hardware {
+    background-color: @surface0;
+    border: 2px solid @surface2;
+    border-left-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+#hardware #custom-system,
+#hardware #disk,
+#hardware #cpu,
+#hardware #memory {
+    background-color: transparent;
+    border: 0;
+    margin: 0;
+    padding: 2px 6px;
 }
 
 #temperature.critical {
@@ -325,13 +361,13 @@ window#waybar.empty #window {
 #idle_inhibitor {
     background-color: @yellow;
     color: @base;
-    border-radius: 9px;
+    border-radius: 0;
 }
 
 #tray {
     /* background-color: @base; */
-    margin: 2px 4px;
-    border-radius: 9px;
+    margin: 0;
+    border-radius: 0;
 }
 
 #custom-launcher,
@@ -340,17 +376,17 @@ window#waybar.empty #window {
 #custom-launcher {
     background-color: @mauve;
     color: @base;
-    border-radius: 9px;
+    border-radius: 0;
     padding: 2px 6px;
-    margin-left: 8px;
+    margin-left: 0;
 }
 
 #custom-power {
     color: @base;
     background-color: @red;
-    border-radius: 9px;
-    margin-left: 4px;
-    margin-right: 8px;
+    border-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
     padding: 2px 6px;
 }
 
@@ -364,7 +400,7 @@ window#waybar.empty #window {
 tooltip {
     background: @base;
     border: 1px solid @mauve;
-    border-radius: 9px;
+    border-radius: 0;
     padding: 1px 4px;
 }
 

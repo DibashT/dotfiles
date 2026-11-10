@@ -138,8 +138,9 @@
     },
       //12 hour format
      //"format": "{:%a %d %b | %I : %M %p}", 
-    "format": "{:%a %d %b | %H : %M}",
-    "format-alt": " {:%Y -%m -%d |  %H : %M : %S}"
+    // "format": "{:%a %d %b | %H : %M}",
+    "format": "{:%H : %M}",
+    "format-alt": " {:%Y-%m-%d}"
   },
 
   // System
@@ -163,7 +164,7 @@
     "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",
     "input-filename": "temp1_input",
     "critical-threshold": 90,
-    "format": " {temperatureC:>3}°C "
+    "format": "{temperatureC:>3}°C "
   },
   // SSD (Root partition)
    "disk": {
@@ -178,7 +179,7 @@
      "format": "󰋊 {percentage_used}% ",
      "path": "/mnt/storage",
      "tooltip-format": "HDD: {used} / {total} used",
-     "on-click": "thunar /mnt/storage"
+     "on-click": "pcmanfm /mnt/storage"
    },
     // Group Hardware
      "group/hardware": {
@@ -224,8 +225,8 @@
       "critical": 15
     },
     "format": "{icon}{capacity: >3}%",
-    "format-charging": " {capacity:>3}%",
-    "format-plugged": " {capacity:>3}%",
+    "format-charging": "{capacity:>3}%",
+    "format-plugged": "{capacity:>3}%",
     "format-alt": "{icon} {time}",
     // "format-good": "", // An empty format will hide the module
     // "format-full": "",

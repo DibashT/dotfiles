@@ -27,7 +27,10 @@
     # Slim progress bar (volume popups carry int:value hints)
     progress_bar_height = 7
     # progress_bar_frame_width = 1
-    # progress_bar_corner_radius = 3
+    # Sharp corners (dunst defaults are already 0; kept explicit).
+    corner_radius = 0
+    progress_bar_corner_radius = 0
+    icon_corner_radius = 0
 
 [urgency_low]
     background = "#16161D"

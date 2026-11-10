@@ -1,10 +1,9 @@
-font-family = "JetBrainsMono Nerd Font Mono"
-# font-family = "JetBrainsMono Nerd Font"
+font-family = "JetBrainsMono Nerd Font"
+# font-family = "RobotoMono Nerd Font Mono"
 # font-family = "Fira Code Regular"
 # font-family = "CommitMono Nerd Font"
 theme = "Kanagawa Wave"
 background-opacity = 0.95
-# font-size = 12
 font-size = 13
 scrollbar = never
 
