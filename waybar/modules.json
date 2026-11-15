@@ -233,8 +233,10 @@
     "format-icons": ["", "", "", "", ""]
   },
   "network": {
-    // "interface": "wlp0s20f3", // (Optional) To force the use of this interface
-    "format": "⚠ Disabled",
+    "interface": "wlp0s20f3",
+    "rfkill": false,
+    "format": "⚠",
+    "format-disabled": "⚠ Disabled",
     "format-wifi": "",
     // "format-ethernet": " {ifname}: {ipaddr}/{cidr}",
     "format-ethernet": "",
@@ -272,7 +274,7 @@
   },
   "custom/power": {
     "format": "⏻",
-    "on-click": "wlogout -p layer-shell -b 3",
+    "on-click": "wlogout -p layer-shell -b 3 -L 315 -R 315 -T 260 -B 260",
     //"on-click": "~/.config/rofi/powermenu/powermenu.sh",
     "tooltip": false
   },

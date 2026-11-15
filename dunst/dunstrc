@@ -17,7 +17,7 @@
     height = (0, 300)
     # Top-right, aligned to window/screen border (X=gap from right, Y=gap from top)
     origin = top-right
-    offset = 16x12
+    offset = 10x10 
     # Icon size
     min_icon_size = 80
     max_icon_size = 80

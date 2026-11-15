@@ -69,6 +69,7 @@ fi
 # --- ALIASES ---
 alias vim='nvim'
 alias cat='bat'
+alias :q="exit"
 
 # man pages through bat (syntax-highlighted; -c keeps colors intact)
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
