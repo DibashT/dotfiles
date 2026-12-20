@@ -148,7 +148,6 @@
             "d":          Delete,
             "D":          DeleteAll,
             "<CR>":       Play,
-            "C":          JumpToCurrent,
             "X":          Shuffle,
         },
     ),
