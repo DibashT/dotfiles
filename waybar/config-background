@@ -1,13 +1,14 @@
 {
   "layer": "top", // Waybar at top layer
   "position": "top", // Waybar position (top|bottom|left|right)
-  "height": 36,
-  "margin": "2 0 0 0",
+  "height": 30,
+  "margin": "0",
   //"margin": "2 0 0 0",
   //"width": 1350, // Waybar width
   // Choose the order of the modules idle_inhibitor
   "modules-left": [
-    "custom/launcher",
+    // Home/launcher disabled. Uncomment this and the custom/launcher block + CSS to restore.
+    // "custom/launcher",
     "sway/workspaces",
     // Declutter: Bg pill removed (Super+Shift+w still works). Uncomment to restore.
     // "custom/swap",
@@ -26,7 +27,8 @@
     "custom/nightlight",
     "backlight",
     "pulseaudio",
-    "temperature",
+    // Temperature moved into the group/hardware drawer. Uncomment to restore its own pill.
+    // "temperature",
     // "cpu",
     // "memory",
     // "disk",

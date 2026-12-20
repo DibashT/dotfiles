@@ -31,7 +31,7 @@
     border: 0;
     padding: 0 0;
     font-family: "Fira Sans Semibold", "Font Awesome 7 Free", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
-    font-size: 15px;
+    font-size: 14px;
 }
 
 window#waybar {
@@ -44,8 +44,8 @@ window#waybar {
     color: @text;
     border-radius: 0;
     margin: 0px 0px;
-    padding: 2px 2px;
-    font-size: 15px;
+    padding: 1px 1px;
+    font-size: 14px;
     opacity: 1;
 }
 
@@ -59,7 +59,7 @@ window#waybar {
     color: @mauve;
     background: none;
     border-radius: 0;
-    font-size: 15px;
+    font-size: 14px;
     opacity: 1;
 }
 
@@ -96,10 +96,12 @@ window#waybar {
     background-color: @surface0;
     opacity: 1;
     border: 2px solid @surface2;
-    border-left-width: 0;
+    /* Launcher disabled: workspaces is now the first pill. Set back to 0
+       when custom/launcher is re-enabled. */
+    border-left-width: 2px;
     border-radius: 0;
     margin: 0;
-    padding: 2px 4px;
+    padding: 1px 3px;
 }
 
 #clock,
@@ -119,10 +121,10 @@ window#waybar {
 #window,
 #tray,
 #custom-power,
-#custom-launcher,
+/* #custom-launcher, Launcher disabled. Uncomment with the module. */
 #custom-system,
 #mpd {
-    padding: 2px 6px;
+    padding: 1px 4px;
     background-color: @surface0;
     opacity: 1;
     border: 2px solid @surface2;
@@ -130,8 +132,9 @@ window#waybar {
     margin: 0;
 }
 
-/* First pill in each bar section keeps its outer left border. */
-#custom-launcher,
+/* First pill in each bar section keeps its outer left border.
+   #custom-launcher is disabled (workspaces now carries the left border). */
+/* #custom-launcher, */
 #clock,
 #custom-nightlight {
     border-left-width: 2px;
@@ -346,11 +349,12 @@ window#waybar.empty #window {
 #hardware #custom-system,
 #hardware #disk,
 #hardware #cpu,
-#hardware #memory {
+#hardware #memory,
+#hardware #temperature {
     background-color: transparent;
     border: 0;
     margin: 0;
-    padding: 2px 6px;
+    padding: 1px 4px;
 }
 
 #temperature.critical {
@@ -362,6 +366,9 @@ window#waybar.empty #window {
     background-color: @yellow;
     color: @base;
     border-radius: 0;
+    /* Keep a fixed icon slot so the lock / lock-open glyphs do not resize
+       the yellow pill. */
+    min-width: 16px;
 }
 
 #tray {
@@ -370,9 +377,10 @@ window#waybar.empty #window {
     border-radius: 0;
 }
 
-#custom-launcher,
+/* #custom-launcher, Launcher disabled. */
 #custom-power {}
 
+/* Launcher disabled. Uncomment with the custom/launcher module.
 #custom-launcher {
     background-color: @mauve;
     color: @base;
@@ -380,6 +388,7 @@ window#waybar.empty #window {
     padding: 2px 6px;
     margin-left: 0;
 }
+*/
 
 #custom-power {
     color: @base;
@@ -387,7 +396,7 @@ window#waybar.empty #window {
     border-radius: 0;
     margin-left: 0;
     margin-right: 0;
-    padding: 2px 6px;
+    padding: 1px 4px;
 }
 
 /* #window { */

@@ -110,7 +110,7 @@
   },
   "tray": {
     "icon-size": 15,
-    "spacing": 4
+    "spacing": 3
   },
   "clock": {
     "tooltip-format": "<tt>{calendar}</tt>",
@@ -194,7 +194,8 @@
              "disk#hdd",
              "disk",
              "cpu",
-             "memory"
+             "memory",
+             "temperature"
             // "backlight",
             //"sway/language"
          ]
@@ -277,11 +278,13 @@
     "on-click": "wlogout -p layer-shell -b 3 -L 315 -R 315 -T 260 -B 260",
     //"on-click": "~/.config/rofi/powermenu/powermenu.sh",
     "tooltip": false
-  },
-  "custom/launcher": {
-    "format": ""  ,
-    // "on-click": "rofi -show drun -replace",
-    "on-click": "rofi -show drun -theme ~/.config/rofi/launchers/launcher-1.rasi -replace",
-    "tooltip": false
   }
+  // Home/launcher disabled. Uncomment this block, the modules-left entry, and the
+  // #custom-launcher CSS rules to restore it.
+  // "custom/launcher": {
+  //   "format": ""  ,
+  //   // "on-click": "rofi -show drun -replace",
+  //   "on-click": "fuzzel",
+  //   "tooltip": false
+  // }
 }
