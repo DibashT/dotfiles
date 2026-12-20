@@ -9,7 +9,8 @@ This repo contains the configs I use for my daily desktop setup:
 - Ghostty
 - Neovim
 - Tmux
-- Rofi
+- Fuzzel
+- Rofi (fallback)
 - Swaylock
 - Wlogout
 - MPD and rmpc
@@ -22,6 +23,7 @@ This repo contains the configs I use for my daily desktop setup:
 ```text
 .
 ├── fastfetch/    # System information
+├── fuzzel/       # Application launcher and picker scripts
 ├── ghostty/      # Terminal configuration and shaders
 ├── lazygit/      # Lazygit configuration
 ├── mpd/          # MPD configuration
@@ -41,7 +43,7 @@ This repo contains the configs I use for my daily desktop setup:
 Core (Fedora):
 
 ```bash
-sudo dnf install -y sway waybar rofi ghostty wlogout swaylock swayidle swaynag wl-clipboard cliphist grimshot wlsunset dbus-x11
+sudo dnf install -y sway waybar rofi fuzzel ghostty wlogout swaylock swayidle swaynag wl-clipboard cliphist grimshot wlsunset dbus-x11
 ```
 
 CLI tools (`~/.zshrc` + Neovim depend on these):
@@ -99,6 +101,7 @@ ln -s ~/dotfiles/ghostty ~/.config/ghostty
 ln -s ~/dotfiles/tmux ~/.config/tmux
 ln -s ~/dotfiles/waybar ~/.config/waybar
 ln -s ~/dotfiles/rofi ~/.config/rofi
+ln -s ~/dotfiles/fuzzel ~/.config/fuzzel
 ln -s ~/dotfiles/.zshrc ~/.zshrc
 ```
 
