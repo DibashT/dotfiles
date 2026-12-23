@@ -245,8 +245,7 @@ vim.lsp.enable({
 })
 
 map("n", "gD", vim.lsp.buf.definition, { desc = "Go to definition" })
-map("n", "ca", vim.lsp.buf.code_action, { desc = "Code actions" })
-map("n", "rn", vim.lsp.buf.rename, { desc = "Rename symbol" })
+-- Code action (gra) and rename (grn) use Neovim's built-in LSP mappings.
 
 -- Auto-format on save (adapted from :help auto-format).
 vim.api.nvim_create_autocmd("LspAttach", {
@@ -470,10 +469,19 @@ dashboard.section.buttons.val = {
 }
 
 -- Footer (Neovim 0.12 native package manager).
-local count = #vim.pack.get()
--- Native calculation of total elapsed milliseconds since binary startup.
-local ms = math.floor(vim.fn.reltimefloat(vim.fn.reltime()) * 1000)
-dashboard.section.footer.val = "⚡ Neovim loaded " .. count .. " packages in " .. ms .. "ms"
+-- info = false skips per-plugin Git lookups (which made startup ~190 ms slower).
+local active_count = #vim.tbl_filter(function(p)
+  return p.active
+end, vim.pack.get(nil, { info = false }))
+-- Function is evaluated when Alpha draws on VimEnter; cache the first value
+-- so later redraws (resize, etc.) show the same startup time.
+local footer_ms
+dashboard.section.footer.val = function()
+  if not footer_ms then
+    footer_ms = math.floor((vim.uv.hrtime() - vim.g.start_time_ns) / 1e6)
+  end
+  return "⚡ Neovim loaded " .. active_count .. " packages in " .. footer_ms .. "ms"
+end
 
 -- Highlights (Kanagawa Wave).
 -- Defined here (after the colorscheme) so they survive
